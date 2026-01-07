@@ -1,0 +1,38 @@
+-- Data contoh untuk mata pelajaran
+INSERT INTO mata_pelajaran (kode_mapel, nama_mapel, kategori, kkm) VALUES
+('MAT', 'Matematika', 'Umum', 75),
+('BIN', 'Bahasa Indonesia', 'Umum', 75),
+('BIG', 'Bahasa Inggris', 'Umum', 75),
+('IPA', 'Ilmu Pengetahuan Alam', 'Umum', 75),
+('IPS', 'Ilmu Pengetahuan Sosial', 'Umum', 75),
+('PKN', 'Pendidikan Kewarganegaraan', 'Umum', 75),
+('PJOK', 'Pendidikan Jasmani, Olahraga dan Kesehatan', 'Umum', 75),
+('SENI', 'Seni Budaya', 'Umum', 75),
+('TIK', 'Teknologi Informasi dan Komunikasi', 'Kejuruan', 75),
+('FIS', 'Fisika', 'Umum', 75);
+
+-- Data contoh untuk siswa
+INSERT INTO siswa (nis, nama_siswa, jenis_kelamin, tanggal_lahir, alamat, kelas, tahun_ajaran) VALUES
+('2023001', 'Ahmad Santoso', 'L', '2007-05-15', 'Jl. Merdeka No. 10', 'X', '2023/2024'),
+('2023002', 'Budi Wijaya', 'L', '2007-08-22', 'Jl. Sudirman No. 25', 'X', '2023/2024'),
+('2023003', 'Citra Lestari', 'P', '2007-03-10', 'Jl. Gatot Subroto No. 5', 'X', '2023/2024'),
+('2023004', 'Dewi Anggraini', 'P', '2006-11-30', 'Jl. Asia Afrika No. 15', 'XI', '2023/2024'),
+('2023005', 'Eko Prasetyo', 'L', '2006-09-12', 'Jl. Diponegoro No. 8', 'XI', '2023/2024'),
+('2023006', 'Fitriani', 'P', '2005-12-25', 'Jl. Ahmad Yani No. 12', 'XII', '2023/2024');
+
+-- Data contoh untuk guru
+INSERT INTO guru (nip, nama_guru, jenis_kelamin, mapel_diampu, no_telp) VALUES
+('198001012001011001', 'Dr. Bambang Supriyanto, M.Pd', 'L', 'MAT', '081234567890'),
+('198002022001022002', 'Drs. Ahmad Sudrajat', 'L', 'BIN', '081234567891'),
+('198003032001033003', 'Siti Nurhaliza, S.Pd', 'P', 'BIG', '081234567892'),
+('198004042001044004', 'Ir. Joko Widodo, M.T', 'L', 'IPA', '081234567893'),
+('198005052001055005', 'Dewi Sartika, S.Pd', 'P', 'IPS', '081234567894');
+
+-- Data contoh untuk nilai
+INSERT INTO nilai (nis, kode_mapel, nilai_uh1, nilai_uh2, nilai_uts, nilai_uas, semester, tahun_ajaran) VALUES
+('2023001', 'MAT', 80, 85, 75, 80, 'Ganjil', '2023/2024'),
+('2023001', 'BIN', 85, 90, 80, 85, 'Ganjil', '2023/2024'),
+('2023002', 'MAT', 75, 80, 70, 75, 'Ganjil', '2023/2024'),
+('2023002', 'BIN', 80, 85, 75, 80, 'Ganjil', '2023/2024'),
+('2023003', 'MAT', 90, 95, 85, 90, 'Ganjil', '2023/2024'),
+('2023003', 'BIN', 85, 90, 80, 85, 'Ganjil', '2023/2024');
